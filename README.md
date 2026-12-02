@@ -25,6 +25,12 @@ I design, secure, and ship production AI systems and regulated financial infrast
 
 ---
 
+### Open Source
+
+- **[rag-eval-es](https://github.com/jvazquezlozano/rag-eval-es)** — Zero-dependency TypeScript toolkit for RAG retrieval evaluation (`Recall@K`, `MRR`, `NDCG@K`), Spanish hybrid search (`BM25 + Dense + RRF`), and Spanish BPE token-tax / chunk-overflow auditing.
+
+---
+
 ### Connect
 
 - **LinkedIn:** [linkedin.com/in/julio-vazquez-lozano](https://www.linkedin.com/in/julio-vazquez-lozano)
